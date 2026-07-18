@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.sakayoridental.pdfdesktop",
+  "versionName": "0.1.0",
+  "versionCode": 1000,
+  "apkUrl": "https://raw.githubusercontent.com/sakayori-dental/pdf-desktop-android-updates/main/pdf-desktop-android-0.1.0.apk",
+  "sha256": "ca4c424dfa076c5bc74e5335dd9e2adae0e02de67348221c26be421cca0af291",
+  "signerSha256": "f34d679957a7af935f5b4dc4832f62c5fa2ba0020ea1ed46058162c0c14d13c1",
+  "sizeBytes": 6081976,
+  "releaseNotes": "Android初回リリース。PDFの関連付け、閲覧・検索・コピー・注釈、手書き署名・印鑑画像、保存・別名保存、署名検証付きアプリ内更新に対応しました。",
+  "publishedAt": "2026-07-18T19:32:17.785Z"
+}
